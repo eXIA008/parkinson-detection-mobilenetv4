@@ -1,15 +1,17 @@
-# Instalasi PyTorch dengan CUDA untuk GTX 1650 Ti — jalankan DULU secara terpisah:
-#   pip install torch torchvision --index-url https://download.pytorch.org/whl/cu124
-torch
-torchvision
-timm
-scikit-learn
-opencv-python
-pandas
-numpy
-matplotlib
-seaborn
-tqdm
-jupyterlab
-ipykernel
-nbformat
+grad-cam==1.5.7
+ipykernel==7.3.0
+matplotlib==3.11.1
+matplotlib-inline==0.2.2
+numpy==2.5.2
+opencv-python==5.0.0.93
+pandas==3.0.5
+pillow==12.3.0
+scikit-learn==1.9.0
+scipy==1.18.1
+seaborn==0.13.2
+timm==1.0.30
+torch==2.11.0+cu130
+torchinfo==1.8.0
+torchview==0.2.7
+torchvision==0.26.0+cu128
+tqdm==4.70.0

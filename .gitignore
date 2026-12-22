@@ -1,16 +1,10 @@
 .ipynb_checkpoints
-.agents/
 .claude/
 
 dataset/
-docs/
 ml-env/
 outputs2/
 outputs_multiseed/
-anti-slop/
-agent/
 
-AGENTS.md
-skills-lock.json
-SCENARIO.md
 dataset.zip
+experiments.zip

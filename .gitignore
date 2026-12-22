@@ -5,7 +5,8 @@
 dataset/
 docs/
 ml-env/
-outputs/
+outputs2/
+outputs_multiseed/
 anti-slop/
 agent/
 

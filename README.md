@@ -1,5 +1,4 @@
-# Parkinson Disease Detection from Handwriting Images (MobileNetV4 + Grad-CAM)
-
+# MobileNetV4 and Explainable AI for Handwriting Image-Based Parkinson Disease Detection
 Kode eksperimen untuk paper *MobileNetV4 and Explainable AI for Handwriting Image-Based Parkinson Disease Detection*. MobileNetV4-Conv-Medium dilatih pada dataset NewHandPD dengan transfer learning dua tahap, lalu dibandingkan dengan MobileNetV2, MobileNetV3-Large, dan EfficientNetV2-S.
 
 **Dataset:** [NewHandPD (UNESP)](https://wwwp.fc.unesp.br/~papa/pub/datasets/Handpd/)

@@ -2,6 +2,8 @@
 
 This is the experiment code for the paper *MobileNetV4 and Explainable AI for Handwriting Image-Based Parkinson Disease Detection*. We trained MobileNetV4-Conv-Medium on the NewHandPD dataset with two-stage transfer learning and compared it with MobileNetV2, MobileNetV3-Large, and EfficientNetV2-S.
 
+**Author:** Daisaq Hadya Albar (103012300158)
+
 **Dataset:** [NewHandPD (UNESP)](https://wwwp.fc.unesp.br/~papa/pub/datasets/Handpd/)
 
 ## Notebooks

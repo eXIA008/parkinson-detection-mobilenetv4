@@ -2,7 +2,7 @@
 
 This is the experiment code for the paper *MobileNetV4 and Explainable AI for Handwriting Image-Based Parkinson Disease Detection*. We trained MobileNetV4-Conv-Medium on the NewHandPD dataset with two-stage transfer learning and compared it with MobileNetV2, MobileNetV3-Large, and EfficientNetV2-S.
 
-**Author:** Daisaq Hadya Albar (103012300158)
+**Authors:** Daisaq Hadya Albar and Untari Novia Wisesty (Telkom University, Indonesia)
 
 **Dataset:** [NewHandPD (UNESP)](https://wwwp.fc.unesp.br/~papa/pub/datasets/Handpd/)
 
@@ -50,3 +50,11 @@ flowchart TD
     F --> I
     I --> J[Grad-CAM]
 ```
+
+## Run
+
+Requires Python 3.13 and an NVIDIA GPU with CUDA.
+
+1. Install the packages: `pip install -r requirements.txt`
+2. Download the NewHandPD images and zip these folders as `dataset/dataset.zip`: `HealthySpiral`, `HealthyMeander`, `HealthyCircle`, `PatientSpiral`, `PatientMeander`, `PatientCircle`. Both Circle downloads unpack to a folder named `Circle`, so rename each one first.
+3. Open either notebook with `jupyter lab` and run all cells.

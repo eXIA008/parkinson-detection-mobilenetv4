@@ -11,7 +11,7 @@ This is the experiment code for the paper *MobileNetV4 and Explainable AI for Ha
 | Notebook | What it does | Where it appears in the paper |
 |---|---|---|
 | `parkinson_final.ipynb` | Grid search, final training, evaluation, latency benchmark, Grad-CAM | Hyperparameter table, classification report, confusion matrix, parameter counts and latency |
-| `parkinson_final_multiseed.ipynb` | Final training run three times with seed 42, macro metrics, McNemar test, Grad-CAM | Results by drawing type, model comparison table, McNemar p-values |
+| `parkinson_final_multirun.ipynb` | Final training run three times with seed 42, macro metrics, McNemar test, Grad-CAM | Results by drawing type, model comparison table, McNemar p-values |
 
 ## Results
 
